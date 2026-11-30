@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Babcock Cafeteria Planner</title>
+  <meta name="description" content="Forecasts plates, cooking quantities and serving lines for the Babcock University cafeteria.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🍲 <span>Babcock Cafeteria Planner</span></div>
+  <nav id="tabs">
+    <a href="#plan" data-tab="plan">Weekly plan</a>
+    <a href="#meal" data-tab="meal">Plan one meal</a>
+    <a href="#performance" data-tab="performance">Model performance</a>
+    <a href="#data" data-tab="data">Data &amp; survey</a>
+    <a href="#about" data-tab="about">About</a>
+  </nav>
+</header>
+
+<main>
+  <div id="loading" class="card">Loading the models…</div>
+
+  <!-- ===================== Weekly plan ===================== -->
+  <section id="tab-plan" class="tab" hidden>
+    <h1>Weekly kitchen plan</h1>
+    <p class="lead">Every meal for the coming days, with the BUSA menu, the weather forecast for Ilishan-Remo and the
+      expected head-count filled in. Change anything you know better and the plan updates.</p>
+    <div class="controls">
+      <label>First day <input type="date" id="w-start"></label>
+      <label>Days <select id="w-days"></select></label>
+      <label>₦ per plate wasted <input type="number" id="w-waste" min="50" step="50" class="cost"></label>
+      <label>₦ per student unserved <input type="number" id="w-short" min="50" step="50" class="cost"></label>
+    </div>
+    <p class="note" id="w-info"></p>
+    <div class="kpis" id="w-kpis"></div>
+    <div class="card"><h3>Plates to cook per day</h3><div class="chart-box"><canvas id="w-chart"></canvas></div></div>
+    <details class="card"><summary>Conditions for each day (edit to match what you know)</summary>
+      <div class="table-wrap"><table id="w-cond"></table></div>
+    </details>
+    <div class="card"><div class="row-between"><h3>The plan</h3><button id="w-csv" class="btn">Download CSV</button></div>
+      <div class="table-wrap"><table id="w-table"></table></div></div>
+    <details class="card"><summary>Serving lines for every 30 minutes</summary>
+      <div class="table-wrap"><table id="w-lines"></table></div>
+      <p class="note" id="w-lines-note"></p>
+    </details>
+  </section>
+
+  <!-- ===================== One meal ===================== -->
+  <section id="tab-meal" class="tab" hidden>
+    <h1>Plan one meal</h1>
+    <div class="split">
+      <div class="card form">
+        <label>Date <input type="date" id="m-date"></label>
+        <div class="radio" id="m-meal"></div>
+        <p class="note" id="m-info"></p>
+        <label>Students on a meal plan on campus <input type="number" id="m-students" min="0" step="50"></label>
+        <div class="two">
+          <label>On the 3-meal plan (%) <input type="number" id="m-share" min="0" max="100"></label>
+          <label>Special-diet students <input type="number" id="m-special" min="0" step="5"></label>
+        </div>
+        <label class="check"><input type="checkbox" id="m-rain"> Rain expected (5 mm or more)</label>
+        <label class="check"><input type="checkbox" id="m-event"> Campus event</label>
+        <label class="check"><input type="checkbox" id="m-holiday"> Public holiday</label>
+        <label>Temperature (°C) <input type="number" id="m-temp" min="15" max="40" step="0.5"></label>
+        <div class="two">
+          <label>₦ per plate wasted <input type="number" id="m-waste" min="50" step="50" class="cost"></label>
+          <label>₦ per student unserved <input type="number" id="m-short" min="50" step="50" class="cost"></label>
+        </div>
+      </div>
+      <div>
+        <h2 id="m-title"></h2>
+        <p id="m-menu"></p>
+        <div class="kpis three" id="m-kpis"></div>
+        <div class="card"><h3>Serving lines</h3><div class="chart-box short"><canvas id="m-chart"></canvas></div></div>
+        <div class="card"><h3>What would change it?</h3><div class="table-wrap"><table id="m-whatif"></table></div></div>
+        <p class="quote" id="m-text"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Performance ===================== -->
+  <section id="tab-performance" class="tab" hidden>
+    <h1>Model performance</h1>
+    <p class="lead" id="p-lead"></p>
+    <div class="kpis" id="p-kpis"></div>
+    <div class="card"><h2>1 · How many plates?</h2>
+      <div class="table-wrap"><table id="p-reg"></table></div>
+      <p class="note">MAE = average number of plates the forecast is off by. WAPE = the same error as a percentage of all
+        plates. A training error far below the test error is a sign of overfitting. Models are chosen by their
+        cross-validation score, never by the test score.</p>
+      <div class="chart-box"><canvas id="p-chart"></canvas></div>
+    </div>
+    <div class="card"><h3>Forecast vs reality on the test weeks</h3><img src="figures/02_forecast_vs_actual.png" alt="Actual plates, model forecast and the kitchen's current method for breakfast, lunch and supper over the test weeks"></div>
+    <div class="grid2">
+      <div class="card"><h3>Error by meal</h3><div class="table-wrap"><table id="p-meal"></table></div></div>
+      <div class="card"><h3>Error by academic phase</h3><div class="table-wrap"><table id="p-phase"></table></div></div>
+    </div>
+    <div class="card"><h3>What drives the forecast?</h3><img src="figures/03_feature_importance.png" alt="Permutation importance of each feature"></div>
+    <div class="card"><h2>2 · How much to cook?</h2>
+      <p id="p-cook-lead"></p>
+      <div class="table-wrap"><table id="p-cook"></table></div>
+      <img src="figures/04_cook_tradeoff.png" alt="Plates wasted against plates short for each cooking plan">
+    </div>
+    <div class="card"><h2>3 · How many serving lines? (classification)</h2>
+      <div class="table-wrap"><table id="p-clf"></table></div>
+      <div class="grid2">
+        <img src="figures/05_staffing_confusion.png" alt="Confusion matrix of the serving-line model">
+        <div><div class="table-wrap"><table id="p-report"></table></div>
+          <ul class="note">
+            <li><b>Missed a High slot</b> (false negative): too few lines open and long queues. This is the costly mistake,
+              so recall on High matters most.</li>
+            <li><b>False alarm for High</b> (false positive): extra staff on a normal slot. It costs wages but harms no one.</li>
+          </ul></div>
+      </div>
+      <img src="figures/06_tuning_curves.png" alt="Training and validation F1 while tuning KNN and the decision tree">
+    </div>
+  </section>
+
+  <!-- ===================== Data & survey ===================== -->
+  <section id="tab-data" class="tab" hidden>
+    <h1>Data &amp; survey</h1>
+    <p class="lead" id="d-lead"></p>
+    <div class="kpis" id="d-kpis"></div>
+    <div class="grid2">
+      <div class="card"><h3>Days a week students eat each meal (of 7)</h3><div class="chart-box short"><canvas id="d-days"></canvas></div></div>
+      <div class="card"><h3>Which meals students eat on weekends</h3><div class="chart-box short"><canvas id="d-weekend"></canvas></div></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>Dish appeal (average rating × share who eat it)</h3><div class="chart-box short"><canvas id="d-dish"></canvas></div></div>
+      <div class="card"><h3>What the survey changed in the model</h3><div class="table-wrap"><table id="d-changes"></table></div></div>
+    </div>
+    <div class="card"><h3>Data quality: what the cleaning step fixed</h3><div class="grid2"><div class="table-wrap"><table id="d-audit"></table></div><div class="table-wrap"><table id="d-clean"></table></div></div></div>
+    <div class="card"><h3>Download the data</h3><ul id="d-links"></ul></div>
+  </section>
+
+  <!-- ===================== About ===================== -->
+  <section id="tab-about" class="tab" hidden>
+    <h1>About this system</h1>
+    <div class="card prose" id="about"></div>
+  </section>
+</main>
+<footer>BU-CSC 325 · Introduction to Machine Learning · Babcock University</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="planner.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

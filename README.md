@@ -16,6 +16,10 @@ The lecturer asked for **both a notebook and an app**:
   self-contained and opens in Google Colab (File → Upload notebook → Runtime → Run all, about 2–5 minutes). Tested on
   pandas 3.1 / scikit-learn 1.9 and Colab-era pandas 2.2 / scikit-learn 1.6.
 - **App:** `streamlit run app.py`. It uses the same method, packaged as a tool for the catering manager.
+- **Website (hosted on Vercel):** [`web/`](web/) is a static version of the app. The trained models are exported to
+  `web/data/model.json` (`python -m src.export_web`) and run directly in the browser through `web/planner.js`, which
+  reproduces the Python predictions exactly (checked on 792 outputs: 0 differences). It needs no server, so Vercel
+  hosts it as a static site (Root Directory: `web`).
 
 The research behind the design is in [docs/MODEL_DESIGN.md](docs/MODEL_DESIGN.md).
 
@@ -112,6 +116,8 @@ src/models.py                  pipeline, TurnoutRegressor, baselines, candidate 
 src/train.py                   training script (python -m src.train [--real])
 src/planner.py                 KitchenPlanner used by the app
 src/plots.py                   report figures -> reports/figures/
+src/export_web.py              exports the trained models to web/data/model.json for the website
+web/                           static website for Vercel (index.html, planner.js = prediction engine, app.js)
 notebooks/                     Colab notebook (+ its generator script; archive/ = first prototype)
 forms/                         student survey script (one Google Form), how-to, meal-count template (simulated)
 docs/MODEL_DESIGN.md           research brief

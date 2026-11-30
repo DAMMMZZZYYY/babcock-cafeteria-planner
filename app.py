@@ -463,7 +463,7 @@ def page_survey():
     m2.metric("On the 2-meal plan", f"{(on['plan'] == '2 meals a day').mean():.0%}")
     m3.metric("Lunches eaten (2-meal plan)", f"{two['days_lunch'].mean() / 7:.0%}",
               help="Average days a week they eat lunch at the cafeteria, out of 7")
-    m4.metric("Eat less in exam weeks", f"{(on['exam'] == 'Less often').mean():.0%}")
+    m4.metric("Eat less in exam weeks", f"{(on['exam'].dropna() == 'Less often').mean():.0%}")
     c1, c2 = st.columns(2)
     with c1:
         st.markdown("**Days a week students eat each meal at the cafeteria (of 7)**")
