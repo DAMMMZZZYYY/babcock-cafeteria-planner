@@ -21,7 +21,7 @@ The lecturer asked for **both a notebook and an app**:
   reproduces the Python predictions exactly (checked on 792 outputs: 0 differences). It needs no server, so Vercel
   hosts it as a static site (Root Directory: `web`).
 
-The research behind the design is in [docs/MODEL_DESIGN.md](docs/MODEL_DESIGN.md).
+The research behind the design is in [docs/MODEL_DESIGN.md](docs/MODEL_DESIGN.md). How to use the website: [docs/USER_GUIDE.md](docs/USER_GUIDE.md).
 
 ## What is real and what is simulated
 
