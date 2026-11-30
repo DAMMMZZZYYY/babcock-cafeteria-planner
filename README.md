@@ -1,131 +1,144 @@
 # Babcock Cafeteria Planner
 
-**BU-CSC 325 Introduction to Machine Learning · group project**
+This is our group project for BU-CSC 325 (Introduction to Machine Learning) at Babcock University.
 
-A machine-learning planning system for the **campus kitchen**. For every breakfast, lunch and supper it answers:
+It helps the cafeteria plan every breakfast, lunch and supper. For each meal it tells you:
 
-| Question | ML task | Model (chosen by cross-validation) |
-|---|---|---|
-| How many plates will be eaten? | Regression on the **turnout rate** (plates ÷ students on a meal plan) | Gradient Boosting (Random Forest close behind), compared with 2 baselines, Linear, Ridge, Decision Tree |
-| How many plates should we cook? | Newsvendor decision | forecast + a buffer learned from the model's errors on unseen weeks |
-| How many serving lines to open? | Classification of each 30-minute slot (Low / Medium / High) | Logistic Regression, compared with KNN, Decision Tree, SVM |
+- how many plates students will eat
+- how many plates to cook, for the main menu and the special diet
+- how many serving lines to open in each half hour
 
-The lecturer asked for **both a notebook and an app**:
+**Live site:** https://babcock-cafeteria-planner.vercel.app
+**Notebook:** [`notebooks/babcock_meal_demand_colab.ipynb`](notebooks/babcock_meal_demand_colab.ipynb). Open it in Google Colab and press Run all.
 
-- **Notebook:** [`notebooks/babcock_meal_demand_colab.ipynb`](notebooks/babcock_meal_demand_colab.ipynb). It is
-  self-contained and opens in Google Colab (File → Upload notebook → Runtime → Run all, about 2–5 minutes). Tested on
-  pandas 3.1 / scikit-learn 1.9 and Colab-era pandas 2.2 / scikit-learn 1.6.
-- **App:** `streamlit run app.py`. It uses the same method, packaged as a tool for the catering manager.
-- **Website (hosted on Vercel):** **https://babcock-cafeteria-planner.vercel.app**. [`web/`](web/) is a static version of the app. The trained models are exported to
-  `web/data/model.json` (`python -m src.export_web`) and run directly in the browser through `web/planner.js`, which
-  reproduces the Python predictions exactly (checked on 792 outputs: 0 differences). It needs no server, so Vercel
-  hosts it as a static site (Root Directory: `web`).
+## Where the data comes from
 
-The research behind the design is in [docs/MODEL_DESIGN.md](docs/MODEL_DESIGN.md). How to use the website: [docs/USER_GUIDE.md](docs/USER_GUIDE.md).
+We couldn't get the cafeteria's own meal records, and we couldn't find any public dataset of university meal counts.
+So we did this instead:
 
-## What is real and what is simulated
+- **We surveyed 46 Babcock students** ([`data/survey/`](data/survey/)). The form asked about their meal plan, how
+  often they eat each meal, weekends, exams, rain, what time they go, and which dishes they like.
+- **We used those answers to simulate a meal log** from September 2022 to today.
+- **The weather is real.** It's the daily weather for Ilishan-Remo from Open-Meteo, plus the live forecast.
+- **The menu and calendar are real.** We used the BUSA weekly menu and the Babcock session: lectures, exams, breaks,
+  Sabbath, Week of Prayer and public holidays.
 
-| Real | Simulated (until real records arrive) |
+Since the meal counts are simulated, we can't say how accurate it would be on real numbers yet. If Catering ever
+shares their records, the app can take them (the template is in [`forms/`](forms/)) and retrain.
+
+What the survey showed us: 44 of the 46 are on the 2-meal plan. Students eat only about half the lunches and suppers
+they've paid for, and hardly ever breakfast. Weekend lunches are busier than weekday ones. About half eat less during
+exams. Rain keeps a lot of people away. Rice is the favourite dish; yam and cornflakes are the least liked.
+
+Because 46 answers is a small sample, each survey number is blended with our earlier guess instead of being used on
+its own (`python -m src.survey`).
+
+## How it works
+
+1. **Clean the meal log.** The raw log is messy on purpose: duplicate rows, the same meal spelled different ways, two
+   date formats, numbers saved as text and some impossible values.
+2. **Predict the turnout rate**, meaning plates ÷ students on a meal plan, then multiply by how many students are on
+   campus. This keeps term time and the holidays on the same scale.
+3. **Compare models.** Two simple baselines, Linear Regression, Ridge, Decision Tree, Random Forest and Gradient
+   Boosting. Each one is tuned with GridSearchCV and time-series cross-validation, and we pick the winner by its
+   cross-validation score.
+4. **Test once** on the last 26 weeks, which the model never saw during training.
+5. **Decide how much to cook.** We add a buffer to the forecast. How big it is depends on what's worse: a wasted
+   plate (₦700) or a student who doesn't get food (₦1,000).
+6. **Plan the serving lines.** Each half hour is labelled Low, Medium or High (we compared Logistic Regression, KNN,
+   Decision Tree and SVM), which means 2, 4 or 6 lines.
+
+The research behind these choices is in [docs/MODEL_DESIGN.md](docs/MODEL_DESIGN.md).
+
+## Results
+
+On the 26 test weeks:
+
+- **Plates:** Gradient Boosting is off by about 123 plates per meal on average, which is 6% of all plates. That's 58%
+  better than the simple-average baseline and 63% better than "same as last week". Random Forest did slightly better
+  on the test weeks, but Gradient Boosting won cross-validation, and that's the rule we pick by.
+- **Cooking:** our plan wastes about 87% less food than the kitchen's usual "last week + 10%", leaves fewer plates
+  short in total, and costs about two-thirds less.
+- **Serving lines:** Logistic Regression gets a macro F1 of about 0.88, and it never mixes up a Low half hour with a
+  High one.
+
+## Three ways to use it
+
+| | What it is |
 |---|---|
-| **Survey of 46 Babcock students** (`data/survey/`): plan types, how often they eat each meal, weekend, exam and rain effects, arrival times, dish ratings | Total number of students on meal plans |
-| The BUSA weekly menu (main menu + special diet), meal times, calendar structure, Sabbath, Friday vespers, Week of Prayer, public holidays | Plates served and arrivals per 30 minutes, generated from the survey's behaviour |
-| **Daily weather in Ilishan-Remo since 2022** and the live forecast (Open-Meteo, free) | |
+| [Website](https://babcock-cafeteria-planner.vercel.app) | The easiest way in. The trained models are exported to `web/data/model.json` and run right in the browser through `web/planner.js`. We checked 792 outputs against the Python code and they all match. How to use it: [docs/USER_GUIDE.md](docs/USER_GUIDE.md) |
+| Streamlit app (`app.py`) | The same tool, run on your own computer. It can also take real meal counts if Catering shares them. |
+| Colab notebook | The full walkthrough: cleaning, features, every model and the evaluation. It takes about 2–5 minutes to run. We tested it on pandas 2.2 / scikit-learn 1.6 (what Colab uses) and pandas 3.1 / scikit-learn 1.9. |
 
-**What the survey showed:** 44 of 46 are on the 2-meal plan; students eat only about **half the lunches and suppers
-they've paid for** and almost never breakfast; weekend lunches are busier than weekday ones; about half eat *less* in
-exam weeks; rain strongly reduces turnout; rice is the favourite dish, while yam and cornflakes are the least liked.
-`python -m src.survey` turns the answers into `data/survey/calibration.json`, blending each estimate with the earlier
-guess (worth 10 answers) because 46 is a small sample.
-
-No public dataset of Nigerian (or any) university meal counts exists; universities keep them internally. Our real
-data on student behaviour comes from a **2-minute student survey**: one Google Form, see [`forms/HOW_TO_USE.md`](forms/HOW_TO_USE.md).
-Its answers replace the simulation's guessed turnout rates, plan shares, weekend, exam and rain effects, and arrival
-times. If Catering ever shares meal counts, the app can upload them (see the template in `forms/`) and retrain on them.
-
-## Run the app (Windows PowerShell)
+## Running it yourself (Windows PowerShell)
 
 ```powershell
-cd "C:\Users\Adams\Desktop\ML Campus Meal Demand"
-python -m venv .venv                      # skip if .venv already exists
+git clone https://github.com/DAMMMZZZYYY/babcock-cafeteria-planner.git
+cd babcock-cafeteria-planner
+python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-python -m src.train                       # builds the data and trains the models (about 2 minutes)
-streamlit run app.py                      # opens http://localhost:8501
+python -m src.train          # builds the data and trains the models, about 2 minutes
+streamlit run app.py         # opens http://localhost:8501
 ```
 
-The first app start trains automatically if no models exist. It needs internet once to download the weather
-history (cached in `data/external/`); without internet the app still runs, using typical monthly weather.
+It needs internet once to download the weather history (it's saved in `data/external/` after that). Without
+internet it still runs, using typical weather for each month.
 
-## App pages
+To refresh the website after retraining, run `python -m src.export_web` and redeploy the `web/` folder.
 
-| Page | What the catering manager gets |
+## Course topics we used
+
+| Topic | Where to find it |
 |---|---|
-| **Weekly plan** | every meal for the next 1–14 days with the BUSA menu, live weather and head-counts filled in. Shows plates to cook (main + special diet), likely range, serving lines and the busiest half hour, with a CSV download. |
-| **Plan one meal** | one meal in detail, serving lines per 30 minutes, and what-if scenarios (rain, event, fewer students) |
-| **Model performance** | every model against the baselines on the unseen test weeks, forecast vs reality, the waste/shortage trade-off against the kitchen's current method, feature importance, and the staffing confusion matrix |
-| **Data & real records** | data patterns, the data-quality audit, and **upload of real meal counts** (if Catering shares them, in the template's layout): the app checks its forecasts against them and retrains once 8+ weeks exist |
-| **About** | the problem, the method, what's real vs simulated, limitations |
+| Classes and data structures (Week 2) | `TurnoutRegressor`, the baseline classes, `KitchenPlanner` |
+| Inspecting and cleaning messy data (Weeks 2–3) | `src/data_prep.py`, notebook sections 2–3 |
+| Feature engineering, `groupby`, `pivot_table`, `np.select` (Week 3) | calendar and "last week" features, busy levels |
+| `ColumnTransformer`, `OneHotEncoder`, `Pipeline`, imputation (Weeks 2 and 4) | `src/models.py` |
+| Linear, Ridge and Decision Tree regression; MAE, RMSE, R² (Week 3) | notebook section 9 |
+| Logistic Regression, KNN, confusion matrix, precision/recall/F1 (Week 4) | notebook section 12, serving-line model |
+| Tree depth and overfitting, SVM, `GridSearchCV` (Week 5) | notebook sections 9.4 and 12 |
+| Time-aware cross-validation, leakage, `joblib`, project structure (Week 4) | `src/train.py` |
 
-The sidebar sets the cost of a wasted plate and of an unserved student. The app turns these into τ, the share of meals the plan should fully serve.
+## Choices we made (and why)
 
-## Results (survey-calibrated meal counts, real weather; test = the latest 26 weeks)
+- **We split by time, not at random.** A random split would let the model learn from future weeks.
+- **We predict the turnout rate, not raw plates.** Students prepay and can't cook, so demand is basically students
+  on a plan × how many show up.
+- **We pick models by cross-validation and use the test set once.** Picking by test score would be cheating.
+- **We left out leftovers, sold-out flags and plates prepared.** Those are only known after the meal.
+- **The menu doesn't add anything on its own.** It repeats every week, so the weekday and meal already carry it
+  (we tested this in notebook section 9.4). Dish preferences come from the survey instead.
+- **The cooking buffer needs checking over time.** It's set from the model's past errors, so it should be re-checked
+  as new weeks come in.
 
-- **Plates:** Gradient Boosting has an average error of about 123 plates per meal (6 % WAPE). That is 58 % below the
-  historical-average baseline and 63 % below "same as last week". Linear models are about 50 % worse because the
-  survey's weekend, rain and exam effects interact. Random Forest scored slightly better on the test weeks, but
-  gradient boosting won cross-validation, which is the rule we choose by.
-- **How much to cook:** at τ ≈ 0.6 the plan wastes about 87 % less food than the kitchen's current rule ("last week + 10 %"),
-  leaves fewer plates short and costs about two-thirds less. On the newest weeks the buffer covered fewer meals than τ, so the
-  deployed buffer is re-learned from errors across all data, including the latest weeks.
-- **Serving lines:** macro F1 ≈ 0.88 (Logistic Regression), with no Low ↔ High confusions.
-
-## How the project maps to the course
-
-| Course topic | Where |
-|---|---|
-| Wk 2: data structures, classes, dataclass-style records | `TurnoutRegressor`, baseline classes, `KitchenPlanner` |
-| Wk 2–3: inspect, audit, clean messy data, `to_numeric(errors="coerce")`, duplicates | `src/data_prep.py`, notebook §2–3 |
-| Wk 3: feature engineering, `groupby`, `pivot_table`, `np.select` | calendar and lag features, busy levels |
-| Wk 2/4: `ColumnTransformer`, `OneHotEncoder(handle_unknown="ignore")`, `Pipeline`, imputation inside the pipeline | `src/models.py` |
-| Wk 3: Linear, Ridge, Decision Tree regression; MAE, RMSE, R², residuals | notebook §9 |
-| Wk 4: Logistic Regression, KNN (k 1–15), confusion matrix, precision/recall/F1, FP vs FN costs | notebook §12, staffing model |
-| Wk 5: tree depth vs overfitting, SVM (C, kernel), `GridSearchCV` | notebook §9.4, §12 |
-| Wk 4: time-aware cross-validation, leakage, `joblib`, `main()` script, project structure | `src/train.py` |
-
-## Design decisions to defend
-
-1. **Time-based split and `TimeSeriesSplit`**, never a random split: random splits leak the future.
-2. **Turnout rate as the target:** students prepay and cannot cook, so demand = students on a plan × turnout.
-3. **Models chosen by CV score; the test set is used once.** (Random Forest is better on the test weeks, but
-   Gradient Boosting won cross-validation, and choosing by test score would be cheating.)
-4. **Leakage columns excluded:** leftovers, sold-out and plates prepared are recorded after the decision.
-5. **The fixed weekly menu carries no extra information** once the model knows the weekday and meal (tested in notebook §9.4).
-6. **Cook quantity = forecast × buffer at τ:** the buffer is calibrated on unseen weeks; coverage must be re-checked regularly.
-
-## Project structure
+## Folders
 
 ```
-app.py                         Streamlit app
-src/config.py                  paths, BUSA menu, costs, features
-src/academic_calendar.py       date -> academic phase, holidays, Week of Prayer
-src/weather.py                 real Ilishan-Remo weather (history + forecast) from Open-Meteo
-src/survey.py                  student survey -> simulation assumptions (data/survey/calibration.json)
-src/simulate.py                simulated meal log (survey-calibrated; prior guesses kept for blending)
-src/data_prep.py               audit, cleaning, features, import of real meal counts
-src/models.py                  pipeline, TurnoutRegressor, baselines, candidate models
-src/train.py                   training script (python -m src.train [--real])
-src/planner.py                 KitchenPlanner used by the app
-src/plots.py                   report figures -> reports/figures/
-src/export_web.py              exports the trained models to web/data/model.json for the website
-web/                           static website for Vercel (index.html, planner.js = prediction engine, app.js)
-notebooks/                     Colab notebook (+ its generator script; archive/ = first prototype)
-forms/                         student survey script (one Google Form), how-to, meal-count template (simulated)
-docs/MODEL_DESIGN.md           research brief
-data/ models/ reports/         generated by src.train
+app.py                       Streamlit app
+src/config.py                paths, BUSA menu, costs, features
+src/academic_calendar.py     date -> term phase, holidays, Week of Prayer
+src/weather.py               Ilishan-Remo weather (history + forecast) from Open-Meteo
+src/survey.py                survey answers -> settings for the simulation
+src/simulate.py              builds the meal log from the survey
+src/data_prep.py             checks, cleaning, features, importing real meal counts
+src/models.py                pipeline, TurnoutRegressor, baselines, candidate models
+src/train.py                 training script (python -m src.train)
+src/planner.py               KitchenPlanner used by the app
+src/plots.py                 report charts -> reports/figures/
+src/export_web.py            exports the trained models for the website
+web/                         the website (index.html, planner.js, app.js)
+notebooks/                   Colab notebook and the script that builds it
+forms/                       the survey script, how to use it, meal-count template
+docs/                        research notes and the user guide
+data/ models/ reports/       created by src.train
 ```
 
-## Limitations
+## Limits
 
-Meal counts are simulated, so real accuracy is unknown until real records are used. A sold-out meal hides true demand.
-A menu that never changes cannot reveal dish preferences. The staffing levels per busy level are assumptions.
-Only aggregate counts are used, never individual students. The plan supports, and does not replace, the catering manager.
+- The meal counts are simulated, so we won't know the real accuracy until we test on real records.
+- 46 survey answers is a small sample (margin of error about ±14 points).
+- When a meal sells out, the real demand is hidden.
+- How many lines to open for each busy level is our assumption.
+- We only use totals, never data about individual students.
+- It's meant to help the catering manager plan, not to replace their judgement.
