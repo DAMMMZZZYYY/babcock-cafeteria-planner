@@ -54,8 +54,6 @@
   <!-- ===================== Weekly plan ===================== -->
   <section id="tab-plan" class="tab" hidden>
     <h1>Weekly plan</h1>
-    <p class="lead">What to cook and how many lines to open, meal by meal. Change anything below and the numbers update.
-      <a href="#guide" class="inline-link">Quick guide<svg class="icon"><use href="#i-arrow"/></svg></a></p>
     <div class="controls">
       <label>Start <input type="date" id="w-start"></label>
       <label>Days <select id="w-days"></select></label>
@@ -64,7 +62,7 @@
     </div>
     <div class="chips" id="w-info"></div>
     <div class="kpis" id="w-kpis"></div>
-    <div class="card"><h2 class="h3">Plates to cook per day</h2><div class="chart-box"><canvas id="w-chart" role="img" aria-label="Plates to cook per day, split by meal"></canvas></div></div>
+    <div class="card"><h2 class="h3">Plates per day</h2><div class="chart-box"><canvas id="w-chart" role="img" aria-label="Plates to cook per day, split by meal"></canvas></div></div>
     <details class="card"><summary><svg class="icon chev"><use href="#i-chevron"/></svg>Edit each day</summary>
       <div class="table-wrap"><table id="w-cond"></table></div>
     </details>
@@ -105,7 +103,6 @@
         <h2 id="m-title"></h2>
         <p id="m-menu" class="menu"></p>
         <div class="kpis three" id="m-kpis"></div>
-        <p class="callout" id="m-text"></p>
         <div class="card"><h2 class="h3">Serving lines</h2><div class="chart-box short"><canvas id="m-chart" role="img" aria-label="Serving lines needed in each half hour"></canvas></div></div>
         <div class="card"><h2 class="h3">What if…</h2><div class="table-wrap"><table id="m-whatif"></table></div></div>
       </div>
@@ -119,8 +116,7 @@
     <div class="kpis" id="p-kpis"></div>
     <div class="card"><h2>Plate forecast</h2>
       <div class="table-wrap"><table id="p-reg"></table></div>
-      <p class="note">MAE is how many plates off the forecast is, on average. Lower is better. The winner was picked on
-        cross-validation, not on the test weeks.</p>
+      <p class="note">Highlighted: chosen model (best CV score).</p>
       <div class="chart-box"><canvas id="p-chart" role="img" aria-label="Test error of each model"></canvas></div>
     </div>
     <div class="card"><h2 class="h3">Forecast vs actual (test weeks)</h2><img src="figures/02_forecast_vs_actual.png" loading="lazy" width="1464" height="1087" alt="Actual plates, model forecast and the kitchen's current method for breakfast, lunch and supper over the test weeks"></div>
@@ -128,7 +124,7 @@
       <div class="card"><h2 class="h3">Error by meal</h2><div class="table-wrap"><table id="p-meal"></table></div></div>
       <div class="card"><h2 class="h3">Error by time of year</h2><div class="table-wrap"><table id="p-phase"></table></div></div>
     </div>
-    <div class="card"><h2 class="h3">What the forecast leans on most</h2><img src="figures/03_feature_importance.png" loading="lazy" width="1116" height="687" alt="Permutation importance of each feature"></div>
+    <div class="card"><h2 class="h3">Feature importance</h2><img src="figures/03_feature_importance.png" loading="lazy" width="1116" height="687" alt="Permutation importance of each feature"></div>
     <div class="card"><h2>How much to cook</h2>
       <p id="p-cook-lead"></p>
       <div class="table-wrap"><table id="p-cook"></table></div>
@@ -138,9 +134,7 @@
       <div class="table-wrap"><table id="p-clf"></table></div>
       <div class="grid2">
         <img src="figures/05_staffing_confusion.png" loading="lazy" width="695" height="626" alt="Confusion matrix of the serving-line model">
-        <div><div class="table-wrap"><table id="p-report"></table></div>
-          <p class="note">Missing a busy (High) half hour means long queues, so recall on High matters most. A false alarm
-            just means extra staff for a while.</p></div>
+        <div><div class="table-wrap"><table id="p-report"></table></div></div>
       </div>
       <img src="figures/06_tuning_curves.png" loading="lazy" width="1618" height="520" alt="Training and validation F1 while tuning KNN and the decision tree">
     </div>
@@ -166,41 +160,33 @@
   <!-- ===================== Guide ===================== -->
   <section id="tab-guide" class="tab" hidden>
     <h1>Guide</h1>
-    <p class="lead">Start on the weekly plan. Most of it is already filled in for you.</p>
     <ol class="steps">
       <li class="card step"><span class="num">1</span><div><h2 class="h3">Pick your days</h2>
-        <p>On <a href="#plan">Weekly plan</a>, choose a start date and how many days (up to 14). The menu, weather and
-          head-count fill in on their own.</p></div></li>
-      <li class="card step"><span class="num">2</span><div><h2 class="h3">Fix what you know</h2>
-        <p>Open <b>Edit each day</b>. Change the number of students, or tick rain, an event or a holiday. The plan updates
-          as you type.</p></div></li>
-      <li class="card step"><span class="num">3</span><div><h2 class="h3">Cook this much</h2>
-        <p><b>Cook: main menu</b> and <b>Cook: special diet</b> are what to prepare. <b>Expected plates</b> is our best
-          guess of what gets eaten.</p></div></li>
-      <li class="card step"><span class="num">4</span><div><h2 class="h3">Open the lines</h2>
-        <p><b>Serving lines</b> is the most you need at once. Open <b>Serving lines by half hour</b> for the full
-          picture: Low = 2, Medium = 4, High = 6.</p></div></li>
-      <li class="card step"><span class="num">5</span><div><h2 class="h3">Set your costs</h2>
-        <p>If running out is worse than wasting food, raise <b>Student not served</b> and the plan cooks a bit more.
-          Raise <b>Wasted plate</b> and it cooks less.</p></div></li>
-      <li class="card step"><span class="num">6</span><div><h2 class="h3">Send it</h2>
-        <p>Press <b>Download CSV</b> and share the file with the kitchen.</p></div></li>
+        <p>Set the start date and number of days on <a href="#plan">Weekly plan</a>.</p></div></li>
+      <li class="card step"><span class="num">2</span><div><h2 class="h3">Edit each day</h2>
+        <p>Change students, rain, events or holidays if needed.</p></div></li>
+      <li class="card step"><span class="num">3</span><div><h2 class="h3">Cook</h2>
+        <p>Use the <b>Cook</b> columns in the plan.</p></div></li>
+      <li class="card step"><span class="num">4</span><div><h2 class="h3">Serving lines</h2>
+        <p>Low = 2, Medium = 4, High = 6.</p></div></li>
+      <li class="card step"><span class="num">5</span><div><h2 class="h3">Costs</h2>
+        <p>Higher shortage cost = cook more. Higher waste cost = cook less.</p></div></li>
+      <li class="card step"><span class="num">6</span><div><h2 class="h3">Download</h2>
+        <p>Download the CSV for the kitchen.</p></div></li>
     </ol>
     <div class="grid2">
-      <div class="card"><h2 class="h3">Just one meal?</h2><p>Use <a href="#meal">One meal</a>. Pick the date and meal,
-        adjust the numbers, and check <b>What if…</b> for rain, an event or fewer students.</p></div>
-      <div class="card"><h2 class="h3">Checking the model</h2><p><a href="#performance">Results</a> shows how far off it
-        was on weeks it never saw. <a href="#data">Data</a> has the survey and every file to download.</p></div>
+      <div class="card"><h2 class="h3">One meal</h2><p>Plan a single meal on <a href="#meal">One meal</a>.</p></div>
+      <div class="card"><h2 class="h3">Results and data</h2><p>See <a href="#performance">Results</a> and <a href="#data">Data</a>.</p></div>
     </div>
-    <div class="card"><h2 class="h3">Words on the page</h2>
+    <div class="card"><h2 class="h3">Terms</h2>
       <dl class="terms">
-        <dt>Expected plates</dt><dd>How many students we think will eat.</dd>
-        <dt>Likely range</dt><dd>Where the real number lands most of the time.</dd>
-        <dt>Cook</dt><dd>Expected plates plus a small buffer so fewer students go without.</dd>
-        <dt>Special diet</dt><dd>Plates for students on the dietician's list.</dd>
-        <dt>Low / Medium / High</dt><dd>How busy a half hour is: under 900, under 1,800, or 1,800+ students arriving.</dd>
-        <dt>τ (tau)</dt><dd>Share of meals the plan aims to fully serve. It comes from the two costs.</dd>
-        <dt>MAE</dt><dd>Average number of plates the forecast is off by.</dd>
+        <dt>Expected plates</dt><dd>Predicted number of students eating.</dd>
+        <dt>Likely range</dt><dd>Low and high estimate.</dd>
+        <dt>Cook</dt><dd>Expected plates plus a buffer.</dd>
+        <dt>Special diet</dt><dd>Students on the dietician's list.</dd>
+        <dt>Low / Medium / High</dt><dd>Under 900, under 1,800, 1,800+ arrivals per half hour.</dd>
+        <dt>τ (tau)</dt><dd>Share of meals fully served.</dd>
+        <dt>MAE</dt><dd>Average error in plates.</dd>
       </dl>
     </div>
   </section>

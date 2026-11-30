@@ -183,18 +183,17 @@
     lastPlan = plan;
     const first = P.parseDate(weekCond[0].date);
     setOnce($("w-info"), chip("calendar", phaseText(first)) +
-      chip("cloud", state.forecast ? "Live weather forecast" : "Typical weather for the month") +
-      chip("target", `Aims to fully serve ${pct(tau())} of meals`));
+      chip("cloud", state.forecast ? "Live weather" : "Typical weather"));
     const total = plan.reduce((s, r) => s + r.cook_total, 0), eaten = plan.reduce((s, r) => s + r.expected_plates, 0);
     const special = plan.reduce((s, r) => s + r.cook_special_diet, 0);
     const busiest = plan.reduce((a, b) => (b.expected_plates > a.expected_plates ? b : a));
     const lines = plan.filter((r) => r.peak_lines !== null);
     const full = lines.filter((r) => r.peak_lines >= cfg.serving_lines.High).length;
-    setKpis($("w-kpis"), kpi("Plates to cook", fmt(total), `${fmt(eaten)} likely eaten`) +
-      kpi("Special diet", fmt(special), "plates") +
+    setKpis($("w-kpis"), kpi("Plates to cook", fmt(total), `${fmt(eaten)} expected`) +
+      kpi("Special diet", fmt(special)) +
       kpi("Busiest meal", `${fmt(busiest.expected_plates)}`, `${dayLabel(busiest.date)}, ${busiest.meal}`) +
-      (lines.length ? kpi("Most lines at once", String(Math.max(...lines.map((r) => r.peak_lines))),
-        full ? `${full} meal${full === 1 ? "" : "s"} need all ${cfg.serving_lines.High}` : "no meal needs all lines") : ""));
+      (lines.length ? kpi("Peak serving lines", String(Math.max(...lines.map((r) => r.peak_lines))),
+        full ? `${full} meal${full === 1 ? "" : "s"} at ${cfg.serving_lines.High} lines` : "") : ""));
     const days = [...new Set(plan.map((r) => r.date))];
     chart("w-chart", {
       type: "bar",
@@ -213,8 +212,8 @@
       table($("w-lines"), ["Day", "Meal", "1st half hour", "2nd", "3rd", "4th"],
         plan.map((r) => [dayLabel(r.date), cap1(r.meal), ...r.slots.map((s) =>
           `<span class="badge ${s.busy_level}">${s.busy_level}</span> ${s.serving_lines} lines <span class="note">${s.slot}</span>`)]));
-      $("w-lines-note").textContent = `Low = ${cfg.serving_lines.Low} lines, Medium = ${cfg.serving_lines.Medium}, ` +
-        `High = ${cfg.serving_lines.High}. High means ${fmt(cfg.high_arrivals)}+ students arriving in half an hour.`;
+      $("w-lines-note").textContent = `Low = ${cfg.serving_lines.Low} lines · Medium = ${cfg.serving_lines.Medium} · ` +
+        `High = ${cfg.serving_lines.High}`;
     }
   }
   startEl.addEventListener("change", buildWeek);
@@ -264,10 +263,8 @@
     const d = P.parseDate(base.date);
     $("m-title").textContent = `${cap1(meal)}, ${P.DAY_NAMES[P.weekday(d)]} ${d.getUTCDate()} ${d.toLocaleString("en-GB", { month: "long", timeZone: "UTC" })}`;
     $("m-menu").innerHTML = `<b>Menu:</b> ${esc(r.main_dish)}<br><b>Special diet:</b> ${esc(r.special_diet_dish)}`;
-    setKpis($("m-kpis"), kpi("Expected plates", fmt(r.expected_plates), `usually ${fmt(r.likely_low)} – ${fmt(r.likely_high)}`) +
+    setKpis($("m-kpis"), kpi("Expected plates", fmt(r.expected_plates), `${fmt(r.likely_low)} – ${fmt(r.likely_high)}`) +
       kpi("Cook: main menu", fmt(r.cook_main_menu)) + kpi("Cook: special diet", fmt(r.cook_special_diet)));
-    $("m-text").innerHTML = `Cook <b>${fmt(r.cook_main_menu)}</b> main menu and <b>${fmt(r.cook_special_diet)}</b> special diet plates. ` +
-      (r.peak_lines ? `Open up to <b>${r.peak_lines} lines</b>, busiest at ${r.busiest_slot}.` : "");
     if (r.slots.length) chart("m-chart", {
       type: "bar",
       data: { labels: r.slots.map((s) => s.slot), datasets: [{ label: "Serving lines", data: r.slots.map((s) => s.serving_lines),
@@ -291,15 +288,12 @@
   // ------------------------------------------------------------------ results
   function renderPerformance() {
     const rep = data.reports, pm = meta.plates_model, base = meta.baseline_test_MAE["Historical average"];
-    const source = meta.source === "simulated" && meta.survey_responses
-      ? `meal records simulated from our survey of ${meta.survey_responses} students` : `${meta.source} meal records`;
     const month = (iso) => P.parseDate(iso).toLocaleString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
-    $("p-lead").textContent = `Trained on ${source} (${month(meta.history[0])} – ${month(meta.history[1])}), then tested on the ` +
-      `last ${cfg.test_weeks || 26} weeks, which the model never saw.`;
+    $("p-lead").textContent = `Test period: ${month(meta.test_period[0])} – ${month(meta.test_period[1])}.`;
     const cur = rep.cook.find((r) => r.plan.startsWith("Kitchen"));
     const buf = rep.cook.find((r) => r.plan === "Forecast + buffer, tau = 0.6");
-    setKpis($("p-kpis"), kpi("Average error", `${fmt(pm.test.MAE)} plates`, `${pm.test["WAPE %"].toFixed(1)}% of all plates`) +
-      kpi("Error vs baseline", pct(pm.test.MAE / base - 1), "compared with a simple average") +
+    setKpis($("p-kpis"), kpi("Average error", `${fmt(pm.test.MAE)} plates`, `${pm.test["WAPE %"].toFixed(1)}% WAPE`) +
+      kpi("Error vs baseline", pct(pm.test.MAE / base - 1), "vs historical average") +
       (cur && buf ? kpi("Food wasted", pct(buf["plates wasted"] / cur["plates wasted"] - 1), "vs “last week + 10%”") : "") +
       (meta.staffing_F1 ? kpi("Serving-line F1", meta.staffing_F1.toFixed(2), meta.staffing_model) : ""));
     table($("p-reg"), ["Model", "CV MAE", "Train MAE", "Test MAE", "Test RMSE", "Test R²", "Test WAPE %", "Test bias"],
@@ -318,9 +312,8 @@
     const errRows = (rows, key) => rows.map((r) => [esc(cap1(String(r[key] || r["Unnamed: 0"]).replace(/_/g, " "))), fmt(r.MAE, 1), r["WAPE %"].toFixed(1), fmt(r.bias, 1)]);
     table($("p-meal"), ["Meal", "MAE", "WAPE %", "Bias"], errRows(rep.by_meal, "Unnamed: 0"), [1, 2, 3]);
     table($("p-phase"), ["Period", "MAE", "WAPE %", "Bias"], errRows(rep.by_phase, "Unnamed: 0"), [1, 2, 3]);
-    $("p-cook-lead").innerHTML = `We cook the forecast plus a small buffer. With ₦${fmt(cfg.waste_cost)} per wasted plate and ` +
-      `₦${fmt(cfg.shortage_cost)} per student not served, the best target is τ = <b>${meta.tau_default.toFixed(2)}</b>: ` +
-      `fully serve about ${pct(meta.tau_default)} of meals. Coverage near that number means the buffer is about right.`;
+    $("p-cook-lead").innerHTML = `Forecast + buffer. τ = <b>${meta.tau_default.toFixed(2)}</b> ` +
+      `(₦${fmt(cfg.waste_cost)} waste, ₦${fmt(cfg.shortage_cost)} shortage).`;
     table($("p-cook"), ["Plan", "Plates wasted", "Plates short", "Meals short %", "Cost (₦)", "Coverage %"],
       rep.cook.map((r) => [esc(r.plan), fmt(r["plates wasted"]), fmt(r["plates short"]), r["meals with a shortage %"].toFixed(1),
         fmt(r["cost (naira)"]), r["coverage %"] === null || r["coverage %"] === undefined ? "–" : r["coverage %"].toFixed(1)]), [1, 2, 3, 4, 5]);
@@ -336,8 +329,7 @@
   function renderData() {
     const s = data.survey, rep = data.reports;
     if (s && s.responses) {
-      $("d-lead").textContent = `${s.responses} students answered our survey. Their answers shape the simulated meal log the ` +
-        `model learns from. The weather is real (Open-Meteo, Ilishan-Remo).`;
+      $("d-lead").textContent = `Survey of ${s.responses} students. Weather from Open-Meteo.`;
       const exam = s.exam || {}, examTotal = Object.values(exam).reduce((a, b) => a + b, 0);
       setKpis($("d-kpis"), kpi("Responses", String(s.responses)) + kpi("On the 2-meal plan", pct(s.two_meal_share)) +
         kpi("Paid lunches eaten", pct(s.two_meal_lunch_rate), "2-meal plan") +
@@ -383,22 +375,14 @@
   function renderAbout() {
     const pm = meta.plates_model;
     $("about").innerHTML = `
-      <p>The Babcock cafeteria feeds thousands of students three times a day. Cook too much and food goes to waste. Cook too
-      little and students go without. This planner predicts each meal and turns that into a cooking and staffing plan.</p>
-      <h2 class="h3">How it works</h2>
+      <p>Meal planning for the Babcock University cafeteria.</p>
       <ul>
-        <li><b>Plates:</b> ${esc(pm.name)} predicts what share of students on a meal plan will turn up, then multiplies by the number on campus.</li>
-        <li><b>Cooking:</b> the forecast plus a buffer, sized by the cost of waste against the cost of running out.</li>
-        <li><b>Special diet:</b> students on the dietician's list × how often they usually come.</li>
-        <li><b>Serving lines:</b> ${esc(meta.staffing_model || "a classifier")} rates each half hour as Low, Medium or High.</li>
+        <li><b>Plates:</b> ${esc(pm.name)}</li>
+        <li><b>Serving lines:</b> ${esc(meta.staffing_model || "")}</li>
+        <li><b>Data:</b> survey of ${meta.survey_responses || 0} students, BUSA menu, Ilishan-Remo weather</li>
+        <li><b>Meal counts:</b> simulated from the survey</li>
       </ul>
-      <h2 class="h3">Real vs simulated</h2>
-      <p><b>Real:</b> our survey of ${meta.survey_responses || 0} students, the BUSA menu, the academic calendar and daily weather for Ilishan-Remo.<br>
-      <b>Simulated:</b> the meal counts and arrival times, built from the survey answers. We couldn't get the cafeteria's own records.</p>
-      <h2 class="h3">Limits</h2>
-      <p>We won't know the real accuracy until we test on real meal counts. ${meta.survey_responses || 0} answers is a small survey.
-      The number of lines per busy level is our assumption. It's a planning aid; the catering manager makes the call.</p>
-      <p class="note">BU-CSC 325 group project. <a href="${meta.repo}" target="_blank" rel="noopener">Code and data on GitHub</a></p>`;
+      <p class="note">BU-CSC 325 group project · <a href="${meta.repo}" target="_blank" rel="noopener">GitHub</a></p>`;
   }
 
   // ------------------------------------------------------------------ tabs
