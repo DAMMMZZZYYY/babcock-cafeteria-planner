@@ -1,0 +1,10 @@
+plan,plates wasted,plates short,meals with a shortage %,cost (naira),coverage %,pinball loss
+Kitchen's current method,181232,48729,24.3,175591400,,
+Cook the forecast (Gradient Boosting),19021,47274,57.2,60589689,,
+"Forecast + buffer, tau = 0.5",17384,49929,59.6,62097800,40.4,62.3
+"Forecast + buffer, tau = 0.6",23430,41223,50.4,57624000,49.6,63.2
+"Forecast + buffer, tau = 0.7",33769,31782,38.1,55420300,61.9,60.0
+"Forecast + buffer, tau = 0.8",46912,24413,30.6,57251400,69.4,53.5
+"Forecast + buffer, tau = 0.9",70685,15544,21.5,65023500,78.5,39.0
+"GB quantile model, tau = 0.6",31265,32128,45.7,54013500,54.3,58.9
+"GB quantile model, tau = 0.8",59209,18399,27.4,59845300,72.6,49.2

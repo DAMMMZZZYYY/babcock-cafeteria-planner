@@ -1,0 +1,47 @@
+Timestamp,Which meal plan are you on?,Are you on a special (dietician-approved) diet?,"In a normal lecture week, how many days do you eat each meal at the cafeteria? [Breakfast]","In a normal lecture week, how many days do you eat each meal at the cafeteria? [Lunch]","In a normal lecture week, how many days do you eat each meal at the cafeteria? [Supper]","On Saturdays (Sabbath), which meals do you usually eat at the cafeteria?","On Sundays, which meals do you usually eat at the cafeteria?",What time do you usually get to the cafeteria? [Breakfast (8-10am)],What time do you usually get to the cafeteria? [Lunch (12-2pm)],What time do you usually get to the cafeteria? [Supper (5-7pm)],"During exam weeks, I eat at the cafeteria...","When it rains, how likely are you to skip a cafeteria meal?","How much do you like these cafeteria dishes? (optional) [Rice (jollof, fried, white)]","How much do you like these cafeteria dishes? (optional) [Beans (porridge, plain)]","How much do you like these cafeteria dishes? (optional) [Swallow (eba, amala, poundo) with soup]","How much do you like these cafeteria dishes? (optional) [Yam (fried, boiled, pottage)]",How much do you like these cafeteria dishes? (optional) [Spaghetti],How much do you like these cafeteria dishes? (optional) [Akara / moi-moi with pap],How much do you like these cafeteria dishes? (optional) [Cornflakes and bread]
+11/25/2026 22:46:52,2 meals a day,No,Never,3-4 days,3-4 days,Breakfast,Supper,I don't go,Third 30 min,Last 30 min,About the same,3,3,1 - Dislike,4,1 - Dislike,4,Don't eat it,Don't eat it
+11/25/2026 22:47:28,2 meals a day,No,Never,3-4 days,3-4 days,"Lunch, Supper","Lunch, Supper",I don't go,Second 30 min,Second 30 min,Less often,4,4,4,2,2,4,5 - Love it,3
+11/25/2026 23:03:19,2 meals a day,No,1-2 days,1-2 days,1-2 days,Lunch,Lunch,,Second 30 min,,Less often,5,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike
+11/25/2026 23:05:42,2 meals a day,No,Never,Every day,5-6 days,"Lunch, None",None,I don't go,Second 30 min,Second 30 min,About the same,3,3,2,3,1 - Dislike,3,,
+11/25/2026 23:06:23,2 meals a day,No,Never,3-4 days,Never,None,None,,Third 30 min,Third 30 min,About the same,2,3,3,3,1 - Dislike,3,3,3
+11/25/2026 23:07:24,2 meals a day,No,Never,1-2 days,5-6 days,"Lunch, Supper",Supper,,Second 30 min,Third 30 min,About the same,2,3,1 - Dislike,1 - Dislike,2,2,,
+11/25/2026 23:09:36,2 meals a day,No,Never,1-2 days,1-2 days,Lunch,Supper,,Third 30 min,Third 30 min,Less often,5,3,2,5 - Love it,5 - Love it,1 - Dislike,,2
+11/25/2026 23:11:49,2 meals a day,No,Never,Never,1-2 days,None,None,I don't go,I don't go,Third 30 min,Less often,5,Don't eat it,2,Don't eat it,Don't eat it,4,3,Don't eat it
+11/25/2026 23:22:06,2 meals a day,No,Never,1-2 days,1-2 days,Breakfast,Lunch,,Third 30 min,,About the same,5,,,Don't eat it,Don't eat it,,Don't eat it,Don't eat it
+11/25/2026 23:22:46,2 meals a day,No,Never,3-4 days,5-6 days,Lunch,None,,Third 30 min,,Less often,5,4,1 - Dislike,4,1 - Dislike,1 - Dislike,4,4
+11/25/2026 23:56:48,2 meals a day,No,Never,1-2 days,1-2 days,None,Lunch,,Second 30 min,Second 30 min,About the same,5,3,3,2,2,3,1 - Dislike,2
+11/26/2026 0:48:48,2 meals a day,No,1-2 days,1-2 days,1-2 days,"Lunch, Supper","Lunch, Supper",,Second 30 min,,Less often,3,3,4,1 - Dislike,3,1 - Dislike,3,1 - Dislike
+11/26/2026 0:51:22,2 meals a day,No,Never,1-2 days,1-2 days,Lunch,None,,Second 30 min,,Less often,1,,1 - Dislike,,1 - Dislike,1 - Dislike,1 - Dislike,
+11/26/2026 6:13:31,2 meals a day,No,Never,3-4 days,Every day,"Lunch, Supper",Supper,,Second 30 min,Second 30 min,Less often,4,4,5 - Love it,2,3,3,4,2
+11/26/2026 7:10:19,2 meals a day,No,Never,3-4 days,1-2 days,Lunch,Lunch,,Third 30 min,,About the same,4,4,4,4,2,2,4,4
+11/26/2026 7:46:13,2 meals a day,No,Never,Every day,5-6 days,"Lunch, Supper","Lunch, Supper",I don't go,Second 30 min,Second 30 min,About the same,2,4,5 - Love it,4,1 - Dislike,4,5 - Love it,Don't eat it
+11/26/2026 7:50:03,2 meals a day,No,Never,Every day,5-6 days,"Lunch, Supper","Lunch, Supper",,Third 30 min,Last 30 min,About the same,3,4,5 - Love it,3,1 - Dislike,3,Don't eat it,Don't eat it
+11/26/2026 7:50:32,2 meals a day,No,Never,Every day,Every day,"Lunch, Supper","Lunch, Supper",I don't go,Second 30 min,Second 30 min,About the same,1,5 - Love it,5 - Love it,5 - Love it,1 - Dislike,5 - Love it,,
+11/26/2026 7:55:20,2 meals a day,No,Never,Every day,3-4 days,None,"Lunch, Supper",I don't go,Second 30 min,,About the same,5,5 - Love it,4,3,Don't eat it,Don't eat it,Don't eat it,Don't eat it
+11/26/2026 8:02:40,2 meals a day,No,Never,1-2 days,Every day,"Lunch, Supper","Lunch, Supper",,Third 30 min,Third 30 min,About the same,4,4,5 - Love it,Don't eat it,3,4,,
+11/26/2026 8:20:06,2 meals a day,No,Never,3-4 days,Every day,,None,I don't go,Third 30 min,Third 30 min,Less often,5,4,Don't eat it,Don't eat it,Don't eat it,Don't eat it,Don't eat it,Don't eat it
+11/26/2026 10:01:15,2 meals a day,No,Never,3-4 days,Never,Lunch,Lunch,,Second 30 min,,Less often,5,2,2,1 - Dislike,1 - Dislike,2,1 - Dislike,2
+11/26/2026 10:05:02,2 meals a day,No,Never,3-4 days,3-4 days,"Lunch, Supper",Supper,I don't go,Second 30 min,Third 30 min,About the same,2,4,Don't eat it,4,4,Don't eat it,Don't eat it,Don't eat it
+11/26/2026 10:11:12,2 meals a day,No,Never,3-4 days,3-4 days,Lunch,Supper,,First 30 min,First 30 min,Less often,5,4,2,4,1 - Dislike,1 - Dislike,4,1 - Dislike
+11/26/2026 10:11:27,2 meals a day,Yes,Never,3-4 days,5-6 days,Lunch,Supper,,Third 30 min,Second 30 min,About the same,5,1 - Dislike,1 - Dislike,2,1 - Dislike,1 - Dislike,3,3
+11/26/2026 10:13:56,2 meals a day,No,Never,3-4 days,3-4 days,"Lunch, Supper",None,,First 30 min,Third 30 min,About the same,5,4,1 - Dislike,2,1 - Dislike,4,4,
+11/26/2026 10:25:42,2 meals a day,No,Never,1-2 days,Never,Lunch,None,,I don't go,,Less often,1,,,5 - Love it,,5 - Love it,,
+11/26/2026 11:08:58,2 meals a day,No,Every day,Every day,Every day,"Lunch, Supper","Lunch, Supper",,Last 30 min,Last 30 min,About the same,4,,,,,,,
+11/26/2026 14:43:21,2 meals a day,No,Never,5-6 days,3-4 days,Lunch,Supper,,Second 30 min,Last 30 min,More often,4,5 - Love it,5 - Love it,3,2,4,5 - Love it,1 - Dislike
+11/26/2026 18:16:34,2 meals a day,No,Never,1-2 days,1-2 days,"Lunch, Supper",Lunch,,First 30 min,Second 30 min,Less often,5,2,2,Don't eat it,Don't eat it,3,Don't eat it,Don't eat it
+11/26/2026 19:10:14,2 meals a day,No,Never,1-2 days,1-2 days,Lunch,Supper,,Third 30 min,Third 30 min,Less often,5,2,3,4,1 - Dislike,1 - Dislike,3,2
+11/26/2026 21:51:53,2 meals a day,No,Never,Every day,3-4 days,"Lunch, Supper",None,I don't go,I don't go,Third 30 min,Less often,4,3,1 - Dislike,2,1 - Dislike,2,3,1 - Dislike
+11/26/2026 21:52:40,2 meals a day,No,Never,Never,Never,None,None,,,,,,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike
+11/26/2026 21:54:28,2 meals a day,No,Never,1-2 days,3-4 days,Lunch,Supper,Last 30 min,Last 30 min,Last 30 min,Less often,5,4,3,3,1 - Dislike,3,1 - Dislike,1 - Dislike
+11/26/2026 21:59:14,3 meals a day,No,1-2 days,1-2 days,5-6 days,Lunch,"Breakfast, Lunch, Supper",First 30 min,I don't go,Second 30 min,Less often,5,3,5 - Love it,1 - Dislike,3,1 - Dislike,5 - Love it,1 - Dislike
+11/26/2026 22:00:13,2 meals a day,No,Never,3-4 days,3-4 days,Lunch,"Lunch, Supper",,Second 30 min,Last 30 min,Less often,5,3,1 - Dislike,3,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike
+11/26/2026 22:00:25,2 meals a day,No,Never,1-2 days,1-2 days,Lunch,None,,,First 30 min,About the same,5,2,1 - Dislike,3,1 - Dislike,1 - Dislike,1 - Dislike,1 - Dislike
+11/26/2026 22:03:59,2 meals a day,No,Never,3-4 days,1-2 days,Lunch,None,,Second 30 min,I don't go,Less often,4,3,1 - Dislike,5 - Love it,2,4,4,Don't eat it
+11/26/2026 22:05:04,2 meals a day,No,Never,3-4 days,3-4 days,Lunch,Supper,I don't go,Third 30 min,Third 30 min,Less often,5,3,3,3,1 - Dislike,1 - Dislike,,
+11/26/2026 22:11:31,2 meals a day,No,Never,3-4 days,3-4 days,Lunch,Supper,,First 30 min,First 30 min,Less often,4,,4,3,1 - Dislike,3,,
+11/26/2026 22:21:22,2 meals a day,No,1-2 days,Every day,5-6 days,"Lunch, Supper",Supper,First 30 min,Third 30 min,Third 30 min,Less often,2,5 - Love it,3,5 - Love it,Don't eat it,Don't eat it,5 - Love it,5 - Love it
+11/26/2026 23:11:30,2 meals a day,No,Never,1-2 days,3-4 days,Lunch,Supper,I don't go,I don't go,Third 30 min,More often,3,4,Don't eat it,Don't eat it,3,4,4,Don't eat it
+11/26/2026 23:34:01,2 meals a day,No,3-4 days,3-4 days,3-4 days,Lunch,Supper,,Last 30 min,Last 30 min,Less often,4,4,2,2,2,2,1 - Dislike,3
+11/27/2026 14:27:11,2 meals a day,No,Never,3-4 days,3-4 days,"Lunch, Supper","Lunch, Supper",,Second 30 min,Third 30 min,About the same,5,3,4,3,1 - Dislike,4,1 - Dislike,1 - Dislike
+11/27/2026 22:46:52,2 meals a day,No,Never,1-2 days,1-2 days,Lunch,Lunch,,Third 30 min,Second 30 min,Less often,5,4,Don't eat it,3,2,3,4,2
+11/30/2026 20:57:25,3 meals a day,No,Never,3-4 days,3-4 days,Supper,Lunch,Second 30 min,Third 30 min,Third 30 min,About the same,3,3,3,2,2,2,4,3

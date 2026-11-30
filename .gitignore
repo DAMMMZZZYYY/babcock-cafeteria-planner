@@ -1,0 +1,12 @@
+# Python / environments
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local tool and editor settings
+.claude/
+.vscode/
+
+# Personal working notes (not part of the project)
+submission/

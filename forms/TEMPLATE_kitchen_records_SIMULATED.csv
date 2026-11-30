@@ -1,0 +1,253 @@
+Timestamp,Date,Meal,Main dish served,Plates prepared (main menu),Plates served (main menu),Special diet plates served,Plates left over (not eaten),Did any dish run out before the end of the meal?,"If yes, what time did it run out?",Arrivals: first 30 minutes,Arrivals: second 30 minutes,Arrivals: third 30 minutes,Arrivals: last 30 minutes,Weather during the meal,Any campus event that affected this meal? (optional),Recorded by (initials)
+31/08/2026 10:00:00,31/08/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",1198,681,22,517,No,,242,205,167,89,Dry,,MB
+31/08/2026 14:00:00,31/08/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",1188,1497,32,0,Yes,,271,532,422,303,Dry,,TK
+31/08/2026 19:00:00,31/08/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",1189,1209,31,0,Yes,,243,392,425,180,Dry,,MB
+01/09/2026 10:00:00,01/09/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",1198,778,22,420,No,,271,272,159,97,Dry,,MB
+01/09/2026 14:00:00,01/09/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",1185,1393,35,0,Yes,,282,509,433,204,Dry,,TK
+01/09/2026 19:00:00,01/09/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",1190,1347,30,0,Yes,,289,453,375,260,Dry,,MB
+02/09/2026 10:00:00,02/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",1197,675,23,522,No,,241,184,161,113,Heavy rain,,MB
+02/09/2026 14:00:00,02/09/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",1186,1243,34,0,Yes,,213,432,406,225,Heavy rain,,AO
+02/09/2026 19:00:00,02/09/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",1188,1218,32,0,Yes,,229,425,400,196,Heavy rain,,AO
+03/09/2026 10:00:00,03/09/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",1198,771,22,427,No,,287,246,166,94,Dry,,AO
+03/09/2026 14:00:00,03/09/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",1190,1434,30,0,Yes,,279,470,443,272,Dry,,AO
+03/09/2026 19:00:00,03/09/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,1189,1463,31,0,Yes,,249,482,467,295,Dry,,MB
+04/09/2026 10:00:00,04/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",1199,674,21,525,No,,219,167,173,136,Heavy rain,,MB
+04/09/2026 14:00:00,04/09/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",1189,1285,31,0,Yes,,151,410,429,326,Heavy rain,,AO
+04/09/2026 19:00:00,04/09/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",1191,1046,29,145,No,,294,392,264,124,Heavy rain,,TK
+05/09/2026 10:00:00,05/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",1198,705,22,493,No,,335,229,115,48,Dry,,MB
+05/09/2026 14:00:00,05/09/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",1189,1512,31,0,Yes,,316,520,392,315,Dry,,AO
+05/09/2026 19:00:00,05/09/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",1185,1274,35,0,Yes,,271,432,332,275,Dry,,MB
+06/09/2026 10:00:00,06/09/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",1198,570,22,628,No,,187,168,148,89,Heavy rain,,AO
+06/09/2026 14:00:00,06/09/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",1186,1118,34,68,No,,223,303,383,243,Heavy rain,,TK
+06/09/2026 19:00:00,06/09/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",1189,1279,31,0,Yes,,210,431,423,246,Heavy rain,,MB
+07/09/2026 10:00:00,07/09/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",3726,3713,104,13,No,,1138,1054,1093,532,Heavy rain,,AO
+07/09/2026 14:00:00,07/09/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",8176,6980,144,1196,No,,959,2465,1872,1828,Heavy rain,,TK
+07/09/2026 19:00:00,07/09/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6579,5460,171,1119,No,,1240,1502,1948,941,Heavy rain,,AO
+08/09/2026 10:00:00,08/09/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4251,3723,109,528,No,,1296,1074,943,520,Dry,,MB
+08/09/2026 14:00:00,08/09/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",7622,6833,148,789,No,,1142,2706,2149,984,Dry,,AO
+08/09/2026 19:00:00,08/09/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",7365,6843,135,522,No,,1537,2295,2189,957,Dry,,MB
+09/09/2026 10:00:00,09/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",3691,3689,109,2,No,,1455,925,919,499,Dry,,TK
+09/09/2026 14:00:00,09/09/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",6769,6508,181,261,No,,1012,2306,1876,1494,Dry,,TK
+09/09/2026 19:00:00,09/09/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",6647,6984,163,0,Yes,,1509,2464,2077,1096,Dry,,TK
+10/09/2026 10:00:00,10/09/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4198,3561,122,637,No,,1176,1126,877,504,Heavy rain,,TK
+10/09/2026 14:00:00,10/09/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",7821,6799,149,1022,No,,927,2019,2418,1584,Heavy rain,,TK
+10/09/2026 19:00:00,10/09/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7981,6444,149,1537,No,,1165,1629,2272,1527,Heavy rain,,TK
+11/09/2026 10:00:00,11/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",3667,3595,113,72,No,,1161,988,904,655,Heavy rain,,MB
+11/09/2026 14:00:00,11/09/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",6983,6199,177,784,No,,846,2048,2053,1429,Heavy rain,,MB
+11/09/2026 19:00:00,11/09/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",5672,5311,178,361,No,,1618,2156,1237,479,Heavy rain,,MB
+12/09/2026 10:00:00,12/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3847,3329,113,518,No,,1424,1080,647,292,Dry,,MB
+12/09/2026 14:00:00,12/09/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",8236,7497,164,739,No,,1821,2425,2045,1371,Dry,,TK
+12/09/2026 19:00:00,12/09/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",7004,6604,126,400,No,,1222,1880,2360,1268,Dry,,TK
+13/09/2026 10:00:00,13/09/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3096,2988,124,108,No,,981,873,711,547,Heavy rain,,MB
+13/09/2026 14:00:00,13/09/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",6108,5659,162,449,No,,1095,1657,1931,1138,Heavy rain,,TK
+13/09/2026 19:00:00,13/09/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",6977,6026,153,951,No,,987,1947,1907,1339,Heavy rain,,AO
+14/09/2026 10:00:00,14/09/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",4518,4085,112,433,No,,1358,1167,1082,590,Heavy rain,,MB
+14/09/2026 14:00:00,14/09/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",8496,7056,144,1440,No,,996,2740,2092,1372,Heavy rain,,AO
+14/09/2026 19:00:00,14/09/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6674,6272,156,402,No,,945,1626,2485,1371,Heavy rain,,MB
+15/09/2026 10:00:00,15/09/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4535,4160,115,375,No,,1355,1346,1054,520,Dry,,TK
+15/09/2026 14:00:00,15/09/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",8301,7365,169,936,No,,1128,2263,2817,1326,Dry,,AO
+15/09/2026 19:00:00,15/09/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",8328,6564,142,1764,No,,1793,2079,1688,1146,Dry,,AO
+16/09/2026 10:00:00,16/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",4491,3657,119,834,No,,1345,991,906,534,Heavy rain,,TK
+16/09/2026 14:00:00,16/09/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",7959,6834,161,1125,No,,1268,1945,2294,1488,Heavy rain,,AO
+16/09/2026 19:00:00,16/09/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",8548,6998,122,1550,No,,1130,2145,2419,1426,Heavy rain,,AO
+17/09/2026 10:00:00,17/09/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4354,3935,116,419,No,,1331,1225,960,535,Heavy rain,,TK
+17/09/2026 14:00:00,17/09/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",8284,7085,146,1199,No,,1050,2260,2513,1409,Heavy rain,,MB
+17/09/2026 19:00:00,17/09/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7850,7101,150,749,No,,968,2274,2375,1634,Heavy rain,,TK
+18/09/2026 10:00:00,18/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",4392,3589,108,803,No,,960,1267,792,678,Heavy rain,,MB
+18/09/2026 14:00:00,18/09/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",7558,6866,182,692,No,,876,2298,2661,1212,Heavy rain,,MB
+18/09/2026 19:00:00,18/09/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",6496,5539,164,957,No,,1611,2028,1341,723,Heavy rain,,MB
+19/09/2026 10:00:00,19/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",4080,3203,100,877,No,,1424,931,614,335,Heavy rain,,TK
+19/09/2026 14:00:00,19/09/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",9149,8254,151,895,No,,1689,2130,2941,1645,Heavy rain,,TK
+19/09/2026 19:00:00,19/09/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",8025,6472,145,1553,No,,1057,2131,1811,1618,Heavy rain,,TK
+20/09/2026 10:00:00,20/09/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3668,3054,112,614,No,,968,949,719,529,Heavy rain,,AO
+20/09/2026 14:00:00,20/09/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",6887,6573,173,314,No,,1463,2043,2056,1185,Heavy rain,,TK
+20/09/2026 19:00:00,20/09/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",7358,6881,142,477,No,,870,2435,2175,1542,Heavy rain,,TK
+21/09/2026 10:00:00,21/09/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",4497,3827,123,670,No,,1153,1105,936,755,Heavy rain,,AO
+21/09/2026 14:00:00,21/09/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",7759,7484,161,275,No,,1265,2188,2623,1569,Heavy rain,,MB
+21/09/2026 19:00:00,21/09/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6908,6132,162,776,No,,1047,1994,1910,1342,Heavy rain,,AO
+22/09/2026 10:00:00,22/09/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4589,3803,111,786,No,,1252,1032,998,632,Heavy rain,,AO
+22/09/2026 14:00:00,22/09/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",8150,6555,140,1595,No,,907,2278,2011,1499,Heavy rain,,AO
+22/09/2026 19:00:00,22/09/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",7234,7051,146,183,No,,1248,2404,1975,1571,Heavy rain,,MB
+23/09/2026 10:00:00,23/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",4032,3874,128,158,No,,1250,1030,930,792,Heavy rain,Sports day,MB
+23/09/2026 14:00:00,23/09/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",7554,7418,146,136,No,,1202,2353,2449,1559,Heavy rain,Sports day,MB
+23/09/2026 19:00:00,23/09/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",7681,6489,149,1192,No,,914,2168,2203,1353,Heavy rain,Sports day,AO
+24/09/2026 10:00:00,24/09/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4360,4147,100,213,No,,1397,1446,882,522,Dry,,MB
+24/09/2026 14:00:00,24/09/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",7805,7090,155,715,No,,1207,2667,1841,1529,Dry,,TK
+24/09/2026 19:00:00,24/09/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7832,7645,148,187,No,,1352,2587,2594,1260,Dry,,TK
+25/09/2026 10:00:00,25/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",3957,3647,113,310,No,,1116,1165,984,495,Heavy rain,Sports day,AO
+25/09/2026 14:00:00,25/09/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",7617,7508,143,109,No,,925,2745,2763,1217,Heavy rain,Sports day,TK
+25/09/2026 19:00:00,25/09/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",6145,6290,135,0,Yes,,1917,2040,1743,724,Heavy rain,Sports day,MB
+26/09/2026 10:00:00,26/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3516,3302,114,214,No,,1635,856,577,349,Heavy rain,,TK
+26/09/2026 14:00:00,26/09/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",9093,8133,157,960,No,,1988,2059,2400,1843,Heavy rain,,AO
+26/09/2026 19:00:00,26/09/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",7122,6329,158,793,No,,915,1936,2229,1407,Heavy rain,,TK
+27/09/2026 10:00:00,27/09/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3370,3221,110,149,No,,1011,1073,717,530,Heavy rain,,AO
+27/09/2026 14:00:00,27/09/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",7291,6370,129,921,No,,1136,1793,1995,1575,Heavy rain,,MB
+27/09/2026 19:00:00,27/09/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",7576,6475,154,1101,No,,822,1925,2345,1536,Heavy rain,,MB
+28/09/2026 10:00:00,28/09/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",4224,3705,106,519,No,,1157,1163,991,499,Heavy rain,,AO
+28/09/2026 14:00:00,28/09/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",8230,7426,150,804,No,,1132,2416,2454,1574,Heavy rain,,TK
+28/09/2026 19:00:00,28/09/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6731,6288,169,443,No,,1123,1761,2300,1273,Heavy rain,,MB
+29/09/2026 10:00:00,29/09/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4176,3794,114,382,No,,1075,937,1272,623,Heavy rain,,MB
+29/09/2026 14:00:00,29/09/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",7189,7365,151,0,Yes,,1451,2334,2319,1412,Heavy rain,,MB
+29/09/2026 19:00:00,29/09/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",7745,6341,145,1404,No,,983,2031,2108,1364,Heavy rain,,TK
+30/09/2026 10:00:00,30/09/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",4275,3682,115,593,No,,1383,1160,868,386,Dry,,AO
+30/09/2026 14:00:00,30/09/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",8139,6676,151,1463,No,,1250,2506,1838,1233,Dry,,MB
+30/09/2026 19:00:00,30/09/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",7122,6891,158,231,No,,1395,2230,2114,1310,Dry,,TK
+01/10/2026 10:00:00,01/10/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4553,3915,107,638,No,,1296,1175,928,624,Dry,,AO
+01/10/2026 14:00:00,01/10/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",7778,6697,162,1081,No,,1298,2183,2004,1374,Dry,,AO
+01/10/2026 19:00:00,01/10/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,8398,6608,142,1790,No,,1418,2203,1887,1243,Dry,,TK
+02/10/2026 10:00:00,02/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",4016,3780,104,236,No,,1399,1140,791,555,Dry,,MB
+02/10/2026 14:00:00,02/10/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",8213,6395,177,1818,No,,1215,2282,1957,1118,Dry,,TK
+02/10/2026 19:00:00,02/10/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",6893,5665,147,1228,No,,1818,2321,1124,549,Dry,,TK
+03/10/2026 10:00:00,03/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3634,3568,106,66,No,,1617,1043,700,314,Heavy rain,,MB
+03/10/2026 14:00:00,03/10/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",8924,7342,166,1582,No,,1488,2072,2199,1748,Heavy rain,,MB
+03/10/2026 19:00:00,03/10/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",6950,6444,160,506,No,,1211,2012,2095,1287,Heavy rain,,TK
+04/10/2026 10:00:00,04/10/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3541,3349,109,192,No,,925,1013,968,552,Heavy rain,,TK
+04/10/2026 14:00:00,04/10/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",6963,6406,157,557,No,,1230,1782,2274,1278,Heavy rain,,TK
+04/10/2026 19:00:00,04/10/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",7125,6279,145,846,No,,1000,2006,2162,1255,Heavy rain,,AO
+05/10/2026 10:00:00,05/10/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",3975,3729,115,246,No,,1087,1208,1027,521,Heavy rain,,AO
+05/10/2026 14:00:00,05/10/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",7973,7431,157,542,No,,1498,2214,2530,1346,Heavy rain,,TK
+05/10/2026 19:00:00,05/10/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6750,5805,180,945,No,,1350,1883,1687,1064,Heavy rain,,TK
+06/10/2026 10:00:00,06/10/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4085,4203,115,0,Yes,,1433,1286,1025,574,Dry,,TK
+06/10/2026 14:00:00,06/10/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",7915,7374,155,541,No,,1549,2337,2577,1065,Dry,,AO
+06/10/2026 19:00:00,06/10/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",6824,7568,136,0,Yes,,1365,2808,2282,1249,Dry,,AO
+07/10/2026 10:00:00,07/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",3971,3557,109,414,No,,1143,1015,762,746,Heavy rain,,AO
+07/10/2026 14:00:00,07/10/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",7167,6909,163,258,No,,1157,2306,2106,1503,Heavy rain,,TK
+07/10/2026 19:00:00,07/10/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",7435,6168,135,1267,No,,1033,1736,2104,1431,Heavy rain,,MB
+08/10/2026 10:00:00,08/10/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4208,4193,112,15,No,,1460,1279,1073,493,Dry,,TK
+08/10/2026 14:00:00,08/10/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",7210,6990,150,220,No,,1254,2533,2095,1258,Dry,,TK
+08/10/2026 19:00:00,08/10/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7103,7118,147,0,Yes,,1245,2453,2447,1120,Dry,,TK
+09/10/2026 10:00:00,09/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",4056,4162,114,0,Yes,,1534,1057,1083,602,Dry,Sports day,MB
+09/10/2026 14:00:00,09/10/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",6875,7095,185,0,Yes,,1513,2457,1792,1518,Dry,Sports day,TK
+09/10/2026 19:00:00,09/10/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",6105,5951,135,154,No,,2195,1957,1516,418,Dry,Sports day,TK
+10/10/2026 10:00:00,10/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3822,3274,118,548,No,,1493,1118,579,202,Dry,,TK
+10/10/2026 14:00:00,10/10/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",7910,7818,150,92,No,,1962,2420,2195,1390,Dry,,TK
+10/10/2026 19:00:00,10/10/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",6954,6241,136,713,No,,1265,1950,1786,1375,Dry,,TK
+11/10/2026 10:00:00,11/10/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3608,3093,102,515,No,,1154,809,734,497,Heavy rain,Sports day,TK
+11/10/2026 14:00:00,11/10/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",6867,6707,183,160,No,,1526,1830,1962,1573,Heavy rain,Sports day,TK
+11/10/2026 19:00:00,11/10/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",6756,7080,144,0,Yes,,1155,2319,2347,1403,Heavy rain,Sports day,MB
+12/10/2026 10:00:00,12/10/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",4205,3512,125,693,No,,1243,1015,722,657,Heavy rain,,MB
+12/10/2026 14:00:00,12/10/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",8394,7175,146,1219,No,,1075,2385,2119,1741,Heavy rain,,AO
+12/10/2026 19:00:00,12/10/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6608,5883,132,725,No,,1177,1812,1836,1191,Heavy rain,,TK
+13/10/2026 10:00:00,13/10/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4762,4030,98,732,No,,1372,1053,1097,606,Heavy rain,,TK
+13/10/2026 14:00:00,13/10/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",8318,6623,162,1695,No,,1184,1865,2296,1440,Heavy rain,,TK
+13/10/2026 19:00:00,13/10/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",8532,6181,138,2351,No,,925,2157,1672,1564,Heavy rain,,AO
+14/10/2026 10:00:00,14/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",4016,3451,114,565,No,,1300,953,805,507,Heavy rain,,AO
+14/10/2026 14:00:00,14/10/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",7804,6658,156,1146,No,,1255,2296,2163,1100,Heavy rain,,TK
+14/10/2026 19:00:00,14/10/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",6952,6422,148,530,No,,984,1886,2337,1363,Heavy rain,,MB
+15/10/2026 10:00:00,15/10/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4742,3630,108,1112,No,,1436,1109,798,395,Dry,,AO
+15/10/2026 14:00:00,15/10/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",7879,6517,161,1362,No,,1301,2400,1890,1088,Dry,,TK
+15/10/2026 19:00:00,15/10/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,8023,6517,157,1506,No,,1171,2126,2131,1247,Dry,,MB
+16/10/2026 10:00:00,16/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",4694,3743,116,951,No,,1542,1009,811,497,Dry,,MB
+16/10/2026 14:00:00,16/10/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",8074,6152,126,1922,No,,1123,2107,2194,854,Dry,,AO
+16/10/2026 19:00:00,16/10/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",6698,5693,152,1005,No,,2024,2228,1155,438,Dry,,AO
+17/10/2026 10:00:00,17/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3696,3042,124,654,No,,1300,908,682,276,Heavy rain,,MB
+17/10/2026 14:00:00,17/10/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",8829,7372,141,1457,No,,1460,2306,2179,1568,Heavy rain,,AO
+17/10/2026 19:00:00,17/10/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",7043,5780,137,1263,No,,971,2001,1756,1189,Heavy rain,,AO
+18/10/2026 10:00:00,18/10/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3479,3254,121,225,No,,962,1167,808,437,Dry,,TK
+18/10/2026 14:00:00,18/10/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",7590,5657,170,1933,No,,1387,1610,1651,1179,Dry,,MB
+18/10/2026 19:00:00,18/10/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",7979,6717,151,1262,No,,1553,2096,2183,1036,Dry,,AO
+19/10/2026 10:00:00,19/10/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",3899,3784,111,115,No,,1433,1288,710,464,Dry,,TK
+19/10/2026 14:00:00,19/10/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",7903,7488,167,415,No,,1397,2527,2351,1379,Dry,,TK
+19/10/2026 19:00:00,19/10/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6480,6059,150,421,No,,1163,2146,1938,962,Dry,,AO
+20/10/2026 10:00:00,20/10/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4439,3824,111,615,No,,1379,1173,822,561,Dry,,MB
+20/10/2026 14:00:00,20/10/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",7341,6985,139,356,No,,1210,2340,2443,1132,Dry,,MB
+20/10/2026 19:00:00,20/10/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",6830,7330,140,0,Yes,,1512,2499,2187,1271,Dry,,TK
+21/10/2026 10:00:00,21/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",3825,3878,105,0,Yes,,1347,1062,1007,566,Dry,,MB
+21/10/2026 14:00:00,21/10/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",7355,6694,155,661,No,,1433,2057,2012,1347,Dry,,TK
+21/10/2026 19:00:00,21/10/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",7111,7395,129,0,Yes,,1589,2435,1801,1698,Dry,,MB
+22/10/2026 10:00:00,22/10/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4027,3850,93,177,No,,1487,1073,815,568,Dry,,MB
+22/10/2026 14:00:00,22/10/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",7219,7353,141,0,Yes,,1232,2856,2040,1365,Dry,,TK
+22/10/2026 19:00:00,22/10/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7212,6963,148,249,No,,1506,2430,2007,1169,Dry,,AO
+23/10/2026 10:00:00,23/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",4133,3627,117,506,No,,1219,1165,920,439,Dry,,AO
+23/10/2026 14:00:00,23/10/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",6748,6480,172,268,No,,1202,2599,1859,991,Dry,,TK
+23/10/2026 19:00:00,23/10/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",6304,5466,136,838,No,,1758,1934,1433,477,Dry,,AO
+24/10/2026 10:00:00,24/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3376,3518,114,0,Yes,,1613,1071,764,184,Dry,,MB
+24/10/2026 14:00:00,24/10/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",8107,8117,173,0,Yes,,2343,2561,1845,1541,Dry,,MB
+24/10/2026 19:00:00,24/10/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",6376,6122,144,254,No,,1243,2026,1942,1055,Dry,,AO
+25/10/2026 10:00:00,25/10/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3609,3328,111,281,No,,1368,861,782,427,Dry,,TK
+25/10/2026 14:00:00,25/10/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",6257,6605,163,0,Yes,,1557,2088,1861,1263,Dry,,AO
+25/10/2026 19:00:00,25/10/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",7432,7228,138,204,No,,1413,2420,2283,1251,Dry,,AO
+26/10/2026 10:00:00,26/10/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",4242,3966,98,276,No,,1337,1310,911,507,Dry,,TK
+26/10/2026 14:00:00,26/10/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",8364,7398,166,966,No,,1400,2445,2286,1434,Dry,,MB
+26/10/2026 19:00:00,26/10/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6759,6639,161,120,No,,1395,2176,1942,1287,Dry,,MB
+27/10/2026 10:00:00,27/10/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4262,3779,118,483,No,,1530,925,959,484,Dry,,TK
+27/10/2026 14:00:00,27/10/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",7796,7139,144,657,No,,1413,2748,2113,1009,Dry,,TK
+27/10/2026 19:00:00,27/10/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",8189,6840,131,1349,No,,1462,2043,2316,1150,Dry,,TK
+28/10/2026 10:00:00,28/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",4325,3758,115,567,No,,1240,1216,970,447,Dry,,AO
+28/10/2026 14:00:00,28/10/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",7490,6556,140,934,No,,1150,2085,2226,1236,Dry,,TK
+28/10/2026 19:00:00,28/10/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",8223,6974,157,1249,No,,1271,2425,2080,1354,Dry,,MB
+29/10/2026 10:00:00,29/10/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4289,3962,101,327,No,,1269,1114,886,794,Dry,,TK
+29/10/2026 14:00:00,29/10/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",8214,7133,136,1081,No,,1325,2478,2129,1338,Dry,,AO
+29/10/2026 19:00:00,29/10/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7775,6824,145,951,No,,1314,2352,2018,1285,Dry,,AO
+30/10/2026 10:00:00,30/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",4052,3375,118,677,No,,869,1203,884,536,Heavy rain,,MB
+30/10/2026 14:00:00,30/10/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",7256,6241,154,1015,No,,994,1881,2173,1347,Heavy rain,,AO
+30/10/2026 19:00:00,30/10/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",6087,5388,153,699,No,,1784,1834,1208,714,Heavy rain,,MB
+31/10/2026 10:00:00,31/10/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3928,3223,122,705,No,,1464,1108,521,252,Dry,Sports day,MB
+31/10/2026 14:00:00,31/10/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",9075,8090,165,985,No,,2285,2387,2319,1263,Dry,Sports day,TK
+31/10/2026 19:00:00,31/10/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",6830,6249,150,581,No,,1228,2057,1884,1229,Dry,Sports day,TK
+01/11/2026 10:00:00,01/11/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3713,3459,117,254,No,,1433,882,812,449,Dry,,MB
+01/11/2026 14:00:00,01/11/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",7397,6573,143,824,No,,1881,2059,1686,1091,Dry,,TK
+01/11/2026 19:00:00,01/11/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",8040,6420,170,1620,No,,1309,2026,2100,1155,Dry,,TK
+02/11/2026 10:00:00,02/11/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",4240,3595,100,645,No,,1396,947,924,427,Dry,Sports day,AO
+02/11/2026 14:00:00,02/11/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",7913,7868,167,45,No,,1445,2603,2496,1490,Dry,Sports day,TK
+02/11/2026 19:00:00,02/11/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",7112,6353,158,759,No,,1516,1860,2095,1041,Dry,Sports day,MB
+03/11/2026 10:00:00,03/11/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4056,3746,104,310,No,,1346,1190,848,467,Dry,,AO
+03/11/2026 14:00:00,03/11/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",7620,6815,160,805,No,,1352,2320,2052,1252,Dry,,AO
+03/11/2026 19:00:00,03/11/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",7297,6586,153,711,No,,1382,2504,1877,975,Dry,,MB
+04/11/2026 10:00:00,04/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",4032,3665,108,367,No,,1627,1002,704,440,Dry,,TK
+04/11/2026 14:00:00,04/11/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",6993,6363,167,630,No,,1027,2238,1999,1266,Dry,,MB
+04/11/2026 19:00:00,04/11/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",7483,6338,137,1145,No,,1340,1998,2269,869,Dry,,AO
+05/11/2026 10:00:00,05/11/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4226,3612,114,614,No,,1295,1164,772,494,Dry,,MB
+05/11/2026 14:00:00,05/11/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",7633,6519,137,1114,No,,1222,2205,2158,1071,Dry,,AO
+05/11/2026 19:00:00,05/11/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7300,6736,150,564,No,,1155,2458,2044,1229,Dry,,TK
+06/11/2026 10:00:00,06/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",3615,3612,115,3,No,,1299,1139,897,392,Dry,,MB
+06/11/2026 14:00:00,06/11/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",6674,6382,156,292,No,,1113,2328,2053,1044,Dry,,AO
+06/11/2026 19:00:00,06/11/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",5765,5521,155,244,No,,2329,1986,910,451,Dry,,TK
+07/11/2026 10:00:00,07/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3448,3198,122,250,No,,1432,1128,529,231,Dry,,MB
+07/11/2026 14:00:00,07/11/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",8675,7963,145,712,No,,2229,2079,2126,1673,Dry,,TK
+07/11/2026 19:00:00,07/11/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",6718,6486,122,232,No,,1197,2152,2166,1093,Dry,,AO
+08/11/2026 10:00:00,08/11/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3701,3285,119,416,No,,1234,910,714,546,Dry,,TK
+08/11/2026 14:00:00,08/11/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",7019,6400,161,619,No,,1604,1966,1829,1162,Dry,,TK
+08/11/2026 19:00:00,08/11/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",6897,6858,143,39,No,,1476,2701,1814,1009,Dry,,MB
+09/11/2026 10:00:00,09/11/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",3977,3431,123,546,No,,1244,1070,766,475,Dry,,MB
+09/11/2026 14:00:00,09/11/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",8742,6816,188,1926,No,,1154,2563,2003,1284,Dry,,TK
+09/11/2026 19:00:00,09/11/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",7080,5960,150,1120,No,,1415,1756,1867,1071,Dry,,AO
+10/11/2026 10:00:00,10/11/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4171,3864,109,307,No,,1143,1311,863,656,Dry,,TK
+10/11/2026 14:00:00,10/11/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",7585,6494,165,1091,No,,1194,2017,2038,1410,Dry,,AO
+10/11/2026 19:00:00,10/11/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",7353,6677,137,676,No,,1183,2615,2090,926,Dry,,MB
+11/11/2026 10:00:00,11/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",4082,3655,108,427,No,,1123,1144,893,602,Dry,,MB
+11/11/2026 14:00:00,11/11/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",7084,5825,166,1259,No,,965,2125,1747,1155,Dry,,TK
+11/11/2026 19:00:00,11/11/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",7052,6109,138,943,No,,1060,2008,1977,1202,Dry,,MB
+12/11/2026 10:00:00,12/11/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",4032,3327,108,705,No,,917,1032,787,698,Heavy rain,,TK
+12/11/2026 14:00:00,12/11/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",7241,5957,149,1284,No,,993,1579,2289,1245,Heavy rain,,TK
+12/11/2026 19:00:00,12/11/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7509,6412,141,1097,No,,1202,1895,2113,1343,Heavy rain,,MB
+13/11/2026 10:00:00,13/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",4020,3468,120,552,No,,1132,1043,787,627,Dry,,MB
+13/11/2026 14:00:00,13/11/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",7093,5839,167,1254,No,,1224,1995,1677,1110,Dry,,MB
+13/11/2026 19:00:00,13/11/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",6182,4994,128,1188,No,,1735,1846,1025,516,Dry,,MB
+14/11/2026 10:00:00,14/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3583,2963,107,620,No,,1492,876,404,297,Dry,,AO
+14/11/2026 14:00:00,14/11/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",8863,7620,147,1243,No,,1910,2213,2037,1607,Dry,,TK
+14/11/2026 19:00:00,14/11/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",7192,5970,148,1222,No,,1254,2018,1902,944,Dry,,MB
+15/11/2026 10:00:00,15/11/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3660,3016,120,644,No,,1096,986,686,368,Dry,Sports day,AO
+15/11/2026 14:00:00,15/11/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",7130,6418,160,712,No,,1780,1832,2050,915,Dry,Sports day,AO
+15/11/2026 19:00:00,15/11/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",7635,6870,145,765,No,,1150,2595,2118,1152,Dry,Sports day,TK
+16/11/2026 10:00:00,16/11/2026,Breakfast,"Cornflakes, bread, milk & granola (take-away)",3836,3506,104,330,No,,1079,1162,838,531,Dry,,MB
+16/11/2026 14:00:00,16/11/2026,Lunch,"White rice & stew / gbadun with tofu, fried rice",7607,6961,153,646,No,,1629,2490,2067,928,Dry,,MB
+16/11/2026 19:00:00,16/11/2026,Supper,"Moi-moi & garri, sweet potatoes, plantain, egg sauce",6645,5859,125,786,No,,1188,2044,1613,1139,Dry,,MB
+17/11/2026 10:00:00,17/11/2026,Breakfast,"Fried yam & egg sauce, akara, moi-moi with pap/oat/custard",4285,3585,115,700,No,,1441,1160,723,376,Dry,,TK
+17/11/2026 14:00:00,17/11/2026,Lunch,"Poundo yam, eba, amala with bitter leaf, okro, efo riro",7205,7044,175,161,No,,1140,2459,2296,1324,Dry,,AO
+17/11/2026 19:00:00,17/11/2026,Supper,"White rice, rice & beans, stew, steamed vegetables, tofu",7394,6720,156,674,No,,1258,2434,1772,1412,Dry,,MB
+18/11/2026 10:00:00,18/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, Peak Choco (take-away)",4060,3841,110,219,No,,1489,1136,894,432,Dry,,TK
+18/11/2026 14:00:00,18/11/2026,Lunch,"Porridge & plain beans, yam pottage with vegetables",6490,6505,150,0,Yes,,1087,2030,2111,1427,Dry,,MB
+18/11/2026 19:00:00,18/11/2026,Supper,"Jollof / white spaghetti with egg, poundo / eba with melon",6753,6214,167,539,No,,1250,1980,2125,1026,Dry,,MB
+19/11/2026 10:00:00,19/11/2026,Breakfast,"Akara, moi-moi with pap/oat/custard",3678,3917,122,0,Yes,,1360,1290,947,442,Dry,,MB
+19/11/2026 14:00:00,19/11/2026,Lunch,"Eba / semovita / amala with melon, ogbono / okro soup",6605,7095,155,0,Yes,,1577,2478,1895,1299,Dry,,AO
+19/11/2026 19:00:00,19/11/2026,Supper,Jollof rice / fried rice with tofu & steamed vegetables,7112,6421,148,691,No,,1275,2066,2169,1058,Dry,,MB
+20/11/2026 10:00:00,20/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk (take-away)",3861,3572,109,289,No,,1282,1182,760,456,Dry,,TK
+20/11/2026 14:00:00,20/11/2026,Lunch,"Porridge / plain beans with stew, fried plantain, garri",6486,6701,164,0,Yes,,957,2629,2281,998,Dry,,TK
+20/11/2026 19:00:00,20/11/2026,Supper,"Eko with moi-moi or efo riro, boiled yam, yam pottage",5525,5048,145,477,No,,1998,1555,999,641,Dry,,MB
+21/11/2026 10:00:00,21/11/2026,Breakfast,"Cornflakes, Golden Morn, bread, milk, boiled egg (take-away)",3281,3086,119,195,No,,1373,1139,555,138,Dry,,MB
+21/11/2026 14:00:00,21/11/2026,Lunch,"Jollof rice, white rice with gbadun stew, tofu, cake & zobo",8443,7466,157,977,No,,2082,2040,2090,1411,Dry,,TK
+21/11/2026 19:00:00,21/11/2026,Supper,"Spaghetti / fried yam, fried potato with egg, chocolate drink",6630,5995,150,635,No,,1408,2015,1729,992,Dry,,AO
+22/11/2026 10:00:00,22/11/2026,Breakfast,"Boiled yam & garden egg stew, akara with pap/oat/custard",3363,3387,107,0,Yes,,1189,923,999,383,Dry,,MB
+22/11/2026 14:00:00,22/11/2026,Lunch,"Porridge beans / plain beans with stew, garri, bread",7154,5845,136,1309,No,,1621,1933,1531,896,Dry,,AO
+22/11/2026 19:00:00,22/11/2026,Supper,"White rice, jollof spaghetti, stew, boiled yam, vegetarian loaf",7640,6348,130,1292,No,,1317,1898,2020,1243,Dry,,AO

@@ -1,0 +1,25 @@
+{
+ "audit": {
+  "rows": 4711,
+  "duplicate_rows": 35,
+  "meal_spellings": 12,
+  "missing_values": {
+   "plan_students": 39,
+   "is_raining": 88,
+   "temperature_c": 147,
+   "plates_served": 42
+  },
+  "missing_target": 42,
+  "negative_target": 18,
+  "impossible_temperature": 31
+ },
+ "cleaning": {
+  "raw_rows": 4711,
+  "filled_plan_students": 39,
+  "removed_duplicates": 59,
+  "removed_same_meal_twice": 11,
+  "removed_bad_date_or_meal": 0,
+  "removed_bad_target": 70,
+  "clean_rows": 4571
+ }
+}
