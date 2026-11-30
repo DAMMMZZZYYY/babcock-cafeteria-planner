@@ -10,7 +10,6 @@ A machine-learning planning system for the **campus kitchen**. For every breakfa
 | How many plates should we cook? | Newsvendor decision | forecast + a buffer learned from the model's errors on unseen weeks |
 | How many serving lines to open? | Classification of each 30-minute slot (Low / Medium / High) | Logistic Regression, compared with KNN, Decision Tree, SVM |
 
-The lecturer asked for **both a notebook and an app**:
 
 - **Notebook:** [`notebooks/babcock_meal_demand_colab.ipynb`](notebooks/babcock_meal_demand_colab.ipynb). It is
   self-contained and opens in Google Colab (File → Upload notebook → Runtime → Run all, about 2–5 minutes). Tested on
@@ -25,7 +24,7 @@ The research behind the design is in [docs/MODEL_DESIGN.md](docs/MODEL_DESIGN.md
 
 ## What is real and what is simulated
 
-| Real | Simulated (until real records arrive) |
+| Real | Simulated ) |
 |---|---|
 | **Survey of 46 Babcock students** (`data/survey/`): plan types, how often they eat each meal, weekend, exam and rain effects, arrival times, dish ratings | Total number of students on meal plans |
 | The BUSA weekly menu (main menu + special diet), meal times, calendar structure, Sabbath, Friday vespers, Week of Prayer, public holidays | Plates served and arrivals per 30 minutes, generated from the survey's behaviour |
